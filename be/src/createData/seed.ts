@@ -7,7 +7,7 @@ async function seed() {
   try {
     await connectDB();
 
-    const sampleProducts = Array.from({ length: 15 }).map((_, i) => {
+    const sampleProducts = Array.from({ length: 10 }).map((_, i) => {
       const basePrice = Math.floor(Math.random() * 2_000_000) + 100_000;
       const discount =
         Math.random() > 0.5 ? Math.floor(Math.random() * 40) + 10 : undefined;
@@ -16,7 +16,7 @@ async function seed() {
         : undefined;
 
       return {
-        name: `Sản phẩm demo ${i + 1} - Hàng chính hãng`,
+        name: `Hàng , sản phẩm ${i + 11}`,
         price: basePrice,
         originalPrice,
         image: `https://picsum.photos/300/300?random=${i + 1}`,
@@ -28,7 +28,7 @@ async function seed() {
       };
     });
 
-    await Product.deleteMany({});
+    // await Product.deleteMany({});
     const docs = await Product.insertMany(sampleProducts);
 
     // 👉 Index vào ES

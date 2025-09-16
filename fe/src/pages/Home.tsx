@@ -12,10 +12,10 @@ const Index = () => {
         <div className="container mx-auto px-4 py-8">
           <div className="text-center space-y-4">
             <h1 className="text-3xl md:text-4xl font-bold text-foreground">
-              Quầy sản phẩm
+              Siêu Sale Cuối Năm 🔥
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Free ship
+              Giảm giá lên đến 50% cho tất cả sản phẩm. Miễn phí vận chuyển toàn quốc!
             </p>
           </div>
         </div>
@@ -25,9 +25,9 @@ const Index = () => {
       <div className="container mx-auto px-4 py-6">
         <div className="flex gap-6">
           {/* Sidebar */}
-          {/* <div className="hidden lg:block w-64 flex-shrink-0">
+          <div className="hidden lg:block w-64 flex-shrink-0">
             <Sidebar />
-          </div> */}
+          </div>
 
           {/* Products */}
           <div className="flex-1">

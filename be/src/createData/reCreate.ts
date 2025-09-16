@@ -13,13 +13,13 @@ async function reindexAll() {
     await es.indices.delete({ index: ES_INDEX });
     console.log("❌ Deleted old index:", ES_INDEX);
   }
-
   // Tạo lại index với mapping chuẩn
   await ensureIndex();
   console.log("✅ Created new index:", ES_INDEX);
 
   // Lấy tất cả product từ Mongo
   const products = await Product.find();
+  
   console.log(`🔄 Reindexing ${products.length} products...`);
 
   // Index từng product

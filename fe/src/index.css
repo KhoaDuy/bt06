@@ -2,105 +2,112 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Design system với tone ấm (Cam – Đỏ – Vàng) */
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
 
 @layer base {
   :root {
-    --background: 30 40% 96%;           /* Nền be sáng */
-    --foreground: 20 30% 15%;           /* Chữ nâu đậm */
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
 
-    --card: 30 40% 98%;
-    --card-foreground: 20 30% 15%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 30 40% 98%;
-    --popover-foreground: 20 30% 15%;
+    --popover: 240 5% 6%;
+    --popover-foreground: 0 0% 98%;
 
-    --primary: 24 95% 58%;              /* Cam sáng */
-    --primary-foreground: 0 0% 100%;
-    --primary-glow: 24 95% 68%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 217 91% 70%;
 
-    --secondary: 40 70% 88%;            /* Vàng nhạt */
-    --secondary-foreground: 20 30% 20%;
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 0 0% 98%;
 
-    --muted: 30 20% 85%;
-    --muted-foreground: 30 15% 35%;
+    --muted: 240 5% 6%;
+    --muted-foreground: 240 5% 64.9%;
 
-    --accent: 45 100% 50%;              /* Vàng tươi */
-    --accent-foreground: 20 30% 15%;
+    --accent: 240 4% 16%;
+    --accent-foreground: 0 0% 98%;
 
-    --destructive: 0 80% 50%;           /* Đỏ cảnh báo */
-    --destructive-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 30 20% 80%;
-    --input: 30 20% 80%;
-    --ring: 24 95% 58%;
+    --border: 240 6% 20%;
+    --input: 240 6% 20%;
+    --ring: 217 91% 60%;
 
-    /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(24 95% 58%), hsl(0 85% 55%));
-    --gradient-background: linear-gradient(135deg, hsl(30 40% 96%), hsl(40 50% 92%));
-    --gradient-card: linear-gradient(135deg, rgba(255, 200, 150, 0.15), rgba(255, 180, 120, 0.1));
+    /* Gradient definitions */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(264 83% 60%));
+    --gradient-background: linear-gradient(135deg, hsl(240 10% 3.9%), hsl(240 15% 6%));
+    --gradient-card: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
     
     /* Glass effect */
-    --glass-bg: rgba(255, 200, 150, 0.15);
-    --glass-border: rgba(255, 180, 120, 0.25);
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
     
     /* Shadows */
-    --shadow-glow: 0 0 40px hsl(24 95% 58% / 0.3);
-    --shadow-card: 0 25px 50px -12px rgba(120, 60, 20, 0.4);
+    --shadow-glow: 0 0 40px hsl(217 91% 60% / 0.3);
+    --shadow-card: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
     
     /* Transitions */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
     --radius: 0.5rem;
 
-    /* Sidebar */
-    --sidebar-background: 30 40% 96%;
-    --sidebar-foreground: 20 30% 15%;
-    --sidebar-primary: 24 95% 58%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 40 90% 88%;
-    --sidebar-accent-foreground: 20 30% 15%;
-    --sidebar-border: 30 20% 80%;
-    --sidebar-ring: 24 95% 58%;
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
   .dark {
-    --background: 20 30% 10%;           /* Nâu rất đậm */
-    --foreground: 40 30% 95%;           /* Trắng ngà */
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
 
-    --card: 20 30% 12%;
-    --card-foreground: 40 30% 95%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
 
-    --popover: 20 30% 12%;
-    --popover-foreground: 40 30% 95%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
 
-    --primary: 24 95% 58%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
 
-    --secondary: 30 20% 25%;
-    --secondary-foreground: 40 30% 95%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
 
-    --muted: 30 20% 25%;
-    --muted-foreground: 30 15% 70%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
 
-    --accent: 45 100% 50%;
-    --accent-foreground: 20 30% 15%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
 
-    --destructive: 0 80% 45%;
-    --destructive-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
 
-    --border: 30 20% 25%;
-    --input: 30 20% 25%;
-    --ring: 24 95% 58%;
-
-    --sidebar-background: 20 30% 12%;
-    --sidebar-foreground: 40 30% 95%;
-    --sidebar-primary: 24 95% 58%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 30 20% 25%;
-    --sidebar-accent-foreground: 40 30% 95%;
-    --sidebar-border: 30 20% 25%;
-    --sidebar-ring: 24 95% 58%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
   }
 }
 

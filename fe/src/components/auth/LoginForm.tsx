@@ -13,6 +13,9 @@ interface LoginFormProps {
 }
 
 const LoginForm = ({ onSwitchToSignUp, onSwitchToForgotPassword, onLoginSuccess }: LoginFormProps) => {
+
+  
+  
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [isLoading, setIsLoading] = useState(false);
@@ -39,13 +42,11 @@ const LoginForm = ({ onSwitchToSignUp, onSwitchToForgotPassword, onLoginSuccess 
       if (data?.token) localStorage.setItem("token", data.token);
       toast({ title: "Đăng nhập thành công!", description: "Chào mừng bạn quay trở lại" });
       onLoginSuccess();
-
       useAuthStore.getState().setData({
           accessToken: data.token,
           name: data.user.name,
-          avatarUrl: 'https://images.pexels.com/photos/1133957/pexels-photo-1133957.jpeg?auto=compress&cs=tinysrgb&w=600'
+          avatarUrl: 'https://images.pexels.com/videos/7126452/pexels-photo-7126452.jpeg?auto=compress&cs=tinysrgb&w=600&loading=lazy'
         });
-
       navigate("/home");
     } catch (e) {
       toast({ title: "Đăng nhập thất bại", description: getErrMsg(e), variant: "destructive" });

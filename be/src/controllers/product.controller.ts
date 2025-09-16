@@ -113,6 +113,9 @@ export const searchProducts = asyncHandler(async (req: Request, res: Response) =
 
   // sort
   let sortClause: any[] = [];
+  if(sort){
+    console.log("server:",sort);
+  }
   switch (sort) {
     
     case 'price_asc': sortClause = [{ price: 'asc' }]; break;

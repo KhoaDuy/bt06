@@ -7,6 +7,10 @@ export async function ensureIndex() {
   const exists = await es.indices.exists({ index: ES_INDEX });
   if (exists) return;
 
+  // my_asciifolding: chuẩn hóa ký tự có dấu thành không dấu (ví dụ: “Cà phê” → “Ca phe”).
+  // my_edge_ngram: tạo n-gram để hỗ trợ auto-complete (ví dụ: “samsung” → “sa”, “sam”, “sams”, …).
+  // vi_edge: analyzer cho indexing → dùng n-gram để tìm nhanh khi gõ dở.
+  // vi_search: analyzer cho truy vấn → không dùng n-gram, chỉ lọc lowercase + bỏ dấu, giúp tìm chính xác hơn.
   await es.indices.create({
     index: ES_INDEX,
     body: {
